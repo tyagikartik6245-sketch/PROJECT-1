@@ -1,0 +1,55 @@
+
+BODY{
+     background-color: rgb(252, 240, 4);
+     font-family: Arial,sans-serif;
+     text-align: center;
+     margin: 0;
+     padding: O;
+}
+H1{
+   color: black;
+   font-size:40PX;
+   text-shadow: 2PX 2PX 5PX BLACK;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 60%;
+   background: scroll;
+   padding: 60px;
+   position: relative;
+}
+.right{
+    width: 40%;
+    background: fixed;
+    position:relative;
+}
+.LOGO{
+    color: yellow;
+    WIDTH:180PX;
+    margin:0 auto;
+    display: block;
+}
+P{
+    font-size: 18PX;
+    COLOR:BLACK;
+    width:70%;
+    MARGIN:AUTO;
+    line-height: 1.6;
+}
+IMG{
+    object-fit: contain;
+    border-radius:15PX;
+    box-shadow:0PX 4PX 10PX rgb(233, 233, 118) ;
+    MARGIN:15PX;
+}
+.CARD{
+    display: flex;
+    HEIGHT:1OOVH;
+    background: rgb(243, 235, 12);
+    padding: 20PX;
+    border-radius: 20PX;
+    WIDTH:80%
+    margin
+}
